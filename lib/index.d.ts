@@ -38,7 +38,7 @@ export { DEFAULT_SETTINGS, WRITABLE_FIELDS, readStoredSettings, withStoredSettin
 export { OfficeAceUpstream } from "./upstream.js";
 declare const PLUGIN_ID = "dsh-connect-officeace";
 declare const PLUGIN_NAME = "DSH Connect OfficeAce";
-export declare const VERSION = "0.2.0";
+export declare const VERSION = "0.2.3";
 /**
  * The plugin's Cordis name — the Loader and the Settings service key on it.
  * It must be the ENTRY ID, not a display title.

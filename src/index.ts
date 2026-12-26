@@ -79,7 +79,7 @@ export { OfficeAceUpstream } from "./upstream.js";
 
 const PLUGIN_ID = "dsh-connect-officeace";
 const PLUGIN_NAME = "DSH Connect OfficeAce";
-export const VERSION = "0.2.0";
+export const VERSION = "0.2.3";
 
 /**
  * The plugin's Cordis name — the Loader and the Settings service key on it.

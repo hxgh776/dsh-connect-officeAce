@@ -71,7 +71,7 @@ dsh plugin --profile desktop add github:hxgh776/dsh-connect-officeAce
 本地开发用 `link:` 更省事（改源码即时生效，无需重装）：
 
 ```sh
-dsh plugin --profile desktop add link:D:/software/dsh-plugin/dsh-connect-officeace
+dsh plugin --profile desktop add link:D:/path/to/dsh-connect-officeace
 ```
 
 仓库已提交 `lib/` 构建产物，所以 git 安装不需要再跑构建。

@@ -85,7 +85,6 @@ const clientInject = pkg.dsh?.client?.inject;
 const expectedInject = [
 	"@deepseek-ai/dsh-client-ui-settings",
 	"@deepseek-ai/dsh-client-ui-slots",
-	"@deepseek-ai/dsh-client-ui-settings-plugins",
 	"@deepseek-ai/dsh-client-locale",
 ];
 check(

@@ -5,7 +5,7 @@
 证据分三级，正文里逐条标注：
 
 - **【实测】** — 2026-11-16 在装有 OfficeAce 1.8.1 的本机（Windows x64）上直接读到或调用到的：注册表项、安装目录文件、`data/storage.sqlite`、Windows 凭据管理器里的 provider state、以及对模型网关的真实 HTTP 调用。
-- **【参考】** — 来自两个参考实现的已验证做法：本机 `/d/software/dsh-plugin/dsh-connect-loomy`，以及 `dingminhua/dsh-connect-trae`（main，tarball 提交树 `7788c45`）。这类证据只对 **DSH 侧机制**成立，**不构成 OfficeAce 上游事实**。
+- **【参考】** — 来自两个参考实现的已验证做法：本机同工作区的 `dsh-connect-loomy`，以及 `dingminhua/dsh-connect-trae`（main，tarball 提交树 `7788c45`）。这类证据只对 **DSH 侧机制**成立，**不构成 OfficeAce 上游事实**。
 - **【推断】** — 没有直接证据。凡是对外行为有影响的推断，都做成了可配置项或明确不实现，不在代码里伪装成事实。
 
 ---

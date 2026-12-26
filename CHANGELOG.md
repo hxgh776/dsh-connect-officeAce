@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.3 — 2026-12-26
+
+- 适配 DSH 0.3.0-rc.5：放开 `peerDependencies` 中 `@deepseek-ai/dsh-host-webserver`、`@deepseek-ai/dsh-llm`、`@deepseek-ai/dsh-llm-pi-ai` 的版本上限到 `>=0.3.0-rc.1 <0.4.0-0`。
+- 客户端移除对 `@deepseek-ai/dsh-client-ui-settings-plugins` 的注入声明（该包在 0.3 已移除），并同步更新 `scripts/verify-client.mjs` 的期望列表。
+
 ## 0.2.2 — 2026-11-19
 
 修掉「默认模型过期」：0.2.1 把 `deepseek-v4-flash` 当作实测可用并设为默认，但该 id 到 11-19 已变成 404 `ModelArts.81009`——桌面端默认路径因此每条消息都 400。
